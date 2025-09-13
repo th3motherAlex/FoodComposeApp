@@ -1,0 +1,349 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:1:1-19:12
+INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:1:1-19:12
+MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7950d9bbf43b44ecd87ec03fc689334d/transformed/coil-compose-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f276238ae7118879162b4b27adaf4599/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2e4af023fa8a354c59b1bead98b4a263/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b3242d2842f1bbcd6432070cf26faddc/transformed/material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d10b2a5afd33f5713ce999834edd72bc/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/cb20cd65eeb6c30fc29d6a7039b05d32/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/476e1eb4d35bb72cd43db186da0f05e9/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/424ffed7d17fde66368174c040623ef9/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/16070784c63eb8c39e3e1324f277e1cc/transformed/ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/34ba160197ac76f7441703b9e0d8b438/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/9e10ef55a384d7694bcf35b309fde4c8/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/3a11302994fdfebc0967d21d7930d953/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8cd6f8c05f2a37829ec143c3c2bd6c14/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/690d34f28c2d287450666bb1ff31b6ee/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/3a76cb4134b9bf9bed10c0dcf0f28ce1/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/bfabad1478ccf9254fb1b2b1a4bb3aef/transformed/activity-1.9.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8fd56649f4c9d013e2f8864ae659c4fa/transformed/activity-ktx-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/01c3055ca8c3d3cb6c9b2dd06b330bd7/transformed/activity-compose-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6c66d1c1236d451ffd32a5ae441c0cd0/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/bb6f815874bf4d6c077e551ecc0a3ce6/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/db71e1b46b189e474723cb8d0b0482c3/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e0071601148d1d2ab6e73e0f76bb0be7/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d354ed3d36190b4511056f1c259d2693/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6867ddba2b7550cca082444618710091/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [io.coil-kt:coil:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/11c3b5d3f7edd21336b3e280681e82eb/transformed/coil-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f4e55767b124630372e5764197381715/transformed/coil-base-2.6.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/74b80d667b65e32ea02682d8090d4db9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7bf309cb18e9172463ead849dde4b672/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ae7865e847b08dbc9119a83661ddcadd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/43f15269dbcbbda70c69264d9cd28c60/transformed/graphics-path-1.0.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/28065f5f066122025e28a58fd2db1895/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/89ce886fcd3eb130a114eeb098e33a4a/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/9340c8e4ec93c6024f653f9fbc10b643/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7b9430dd6877bd81575ef7ee1ac5e393/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d992ef68630c52dbe935afac9ac7ec66/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8b5cc7dac894909f160adea765e0b29b/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/29c65f07560bf9df1c2c9058493eaadf/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/72693f9e90a134ab6ec8368b47d17e6f/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7b9f777c6a6298f61b093426c4a2876d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/33a21476f33202c530ae4a900d6b2716/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d1d85e5f51169b625eebef5950f6dc04/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/0e584df1d572cf424f4a007ceee168fa/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/be96f1fb4b531d4251d747d6c5c160a7/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d866c19bca01f6c0fbdf2850723cdfc6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4e079ffedb7a9a3158c0573c48c347d/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e86c4d2ae5a0d8a24d048fac0b361e1c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/a036d00c6c7ab1dbb4e35f49778eff7f/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/db99a3a316f08a34e26b7f80d531ef7a/transformed/exifinterface-1.3.7/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ac06e847b627e818e9e8279af5234ced/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6e4a09823c2603cdc9110db024c76cdf/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:2:5-67
+	android:name
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:2:22-64
+application
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:3:5-18:19
+INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:3:5-18:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d866c19bca01f6c0fbdf2850723cdfc6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d866c19bca01f6c0fbdf2850723cdfc6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e86c4d2ae5a0d8a24d048fac0b361e1c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e86c4d2ae5a0d8a24d048fac0b361e1c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:7:9-35
+	android:label
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:5:9-41
+	android:icon
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:6:9-58
+	android:allowBackup
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:8:9-72
+activity#com.example.foodapp.MainActivity
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:9:9-17:20
+	android:exported
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:11:13-36
+	android:name
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:10:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.DEFAULT+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:12:13-16:29
+action#android.intent.action.MAIN
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:13:17-69
+	android:name
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:13:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:14:17-77
+	android:name
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:14:27-74
+category#android.intent.category.DEFAULT
+ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:15:17-76
+	android:name
+		ADDED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml:15:27-73
+uses-sdk
+INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7950d9bbf43b44ecd87ec03fc689334d/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7950d9bbf43b44ecd87ec03fc689334d/transformed/coil-compose-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f276238ae7118879162b4b27adaf4599/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f276238ae7118879162b4b27adaf4599/transformed/coil-compose-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2e4af023fa8a354c59b1bead98b4a263/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2e4af023fa8a354c59b1bead98b4a263/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b3242d2842f1bbcd6432070cf26faddc/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b3242d2842f1bbcd6432070cf26faddc/transformed/material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d10b2a5afd33f5713ce999834edd72bc/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d10b2a5afd33f5713ce999834edd72bc/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/cb20cd65eeb6c30fc29d6a7039b05d32/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/cb20cd65eeb6c30fc29d6a7039b05d32/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/476e1eb4d35bb72cd43db186da0f05e9/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/476e1eb4d35bb72cd43db186da0f05e9/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/424ffed7d17fde66368174c040623ef9/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/424ffed7d17fde66368174c040623ef9/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/16070784c63eb8c39e3e1324f277e1cc/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/16070784c63eb8c39e3e1324f277e1cc/transformed/ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/34ba160197ac76f7441703b9e0d8b438/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/34ba160197ac76f7441703b9e0d8b438/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/9e10ef55a384d7694bcf35b309fde4c8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/9e10ef55a384d7694bcf35b309fde4c8/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/3a11302994fdfebc0967d21d7930d953/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/3a11302994fdfebc0967d21d7930d953/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8cd6f8c05f2a37829ec143c3c2bd6c14/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8cd6f8c05f2a37829ec143c3c2bd6c14/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/690d34f28c2d287450666bb1ff31b6ee/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/690d34f28c2d287450666bb1ff31b6ee/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/3a76cb4134b9bf9bed10c0dcf0f28ce1/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/3a76cb4134b9bf9bed10c0dcf0f28ce1/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/bfabad1478ccf9254fb1b2b1a4bb3aef/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/bfabad1478ccf9254fb1b2b1a4bb3aef/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8fd56649f4c9d013e2f8864ae659c4fa/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8fd56649f4c9d013e2f8864ae659c4fa/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/01c3055ca8c3d3cb6c9b2dd06b330bd7/transformed/activity-compose-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.2] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/01c3055ca8c3d3cb6c9b2dd06b330bd7/transformed/activity-compose-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6c66d1c1236d451ffd32a5ae441c0cd0/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6c66d1c1236d451ffd32a5ae441c0cd0/transformed/accompanist-drawablepainter-0.32.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/bb6f815874bf4d6c077e551ecc0a3ce6/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/bb6f815874bf4d6c077e551ecc0a3ce6/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/db71e1b46b189e474723cb8d0b0482c3/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/db71e1b46b189e474723cb8d0b0482c3/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e0071601148d1d2ab6e73e0f76bb0be7/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e0071601148d1d2ab6e73e0f76bb0be7/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d354ed3d36190b4511056f1c259d2693/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d354ed3d36190b4511056f1c259d2693/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6867ddba2b7550cca082444618710091/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6867ddba2b7550cca082444618710091/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [io.coil-kt:coil:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/11c3b5d3f7edd21336b3e280681e82eb/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/11c3b5d3f7edd21336b3e280681e82eb/transformed/coil-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f4e55767b124630372e5764197381715/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.6.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f4e55767b124630372e5764197381715/transformed/coil-base-2.6.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/74b80d667b65e32ea02682d8090d4db9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/74b80d667b65e32ea02682d8090d4db9/transformed/appcompat-resources-1.6.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7bf309cb18e9172463ead849dde4b672/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7bf309cb18e9172463ead849dde4b672/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ae7865e847b08dbc9119a83661ddcadd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ae7865e847b08dbc9119a83661ddcadd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/43f15269dbcbbda70c69264d9cd28c60/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/43f15269dbcbbda70c69264d9cd28c60/transformed/graphics-path-1.0.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/28065f5f066122025e28a58fd2db1895/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/28065f5f066122025e28a58fd2db1895/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/89ce886fcd3eb130a114eeb098e33a4a/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/89ce886fcd3eb130a114eeb098e33a4a/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/9340c8e4ec93c6024f653f9fbc10b643/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/9340c8e4ec93c6024f653f9fbc10b643/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7b9430dd6877bd81575ef7ee1ac5e393/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7b9430dd6877bd81575ef7ee1ac5e393/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d992ef68630c52dbe935afac9ac7ec66/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d992ef68630c52dbe935afac9ac7ec66/transformed/lifecycle-livedata-core-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8b5cc7dac894909f160adea765e0b29b/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/8b5cc7dac894909f160adea765e0b29b/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/29c65f07560bf9df1c2c9058493eaadf/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/29c65f07560bf9df1c2c9058493eaadf/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/72693f9e90a134ab6ec8368b47d17e6f/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/72693f9e90a134ab6ec8368b47d17e6f/transformed/lifecycle-viewmodel-ktx-2.8.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7b9f777c6a6298f61b093426c4a2876d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/7b9f777c6a6298f61b093426c4a2876d/transformed/lifecycle-runtime-compose-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/33a21476f33202c530ae4a900d6b2716/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/33a21476f33202c530ae4a900d6b2716/transformed/lifecycle-viewmodel-savedstate-2.8.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d1d85e5f51169b625eebef5950f6dc04/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d1d85e5f51169b625eebef5950f6dc04/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/0e584df1d572cf424f4a007ceee168fa/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/0e584df1d572cf424f4a007ceee168fa/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/be96f1fb4b531d4251d747d6c5c160a7/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/be96f1fb4b531d4251d747d6c5c160a7/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d866c19bca01f6c0fbdf2850723cdfc6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/d866c19bca01f6c0fbdf2850723cdfc6/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4e079ffedb7a9a3158c0573c48c347d/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4e079ffedb7a9a3158c0573c48c347d/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e86c4d2ae5a0d8a24d048fac0b361e1c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e86c4d2ae5a0d8a24d048fac0b361e1c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/a036d00c6c7ab1dbb4e35f49778eff7f/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/a036d00c6c7ab1dbb4e35f49778eff7f/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/db99a3a316f08a34e26b7f80d531ef7a/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/db99a3a316f08a34e26b7f80d531ef7a/transformed/exifinterface-1.3.7/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ac06e847b627e818e9e8279af5234ced/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ac06e847b627e818e9e8279af5234ced/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6e4a09823c2603cdc9110db024c76cdf/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/6e4a09823c2603cdc9110db024c76cdf/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/carloslopezgarcia/Downloads/FoodComposeApp/app/src/main/AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/ec7856ec2dab32149c03300abdac1def/transformed/ui-tooling-release/AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.7.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/b4d966a0ce99eab5f88b3c94d975a87d/transformed/ui-test-manifest-1.7.1/AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e86c4d2ae5a0d8a24d048fac0b361e1c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/e86c4d2ae5a0d8a24d048fac0b361e1c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5f072708c31742aaa709244df0b9bf3/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.foodapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.foodapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/f5e91bcdc09ba2865a80e399c0d03640/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.3] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/5bcb72c6bc81bbd4d6888c8557dd9423/transformed/lifecycle-process-2.8.3/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/carloslopezgarcia/.gradle/caches/9.0-milestone-1/transforms/2f384371288089b9737844f072b46c84/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
